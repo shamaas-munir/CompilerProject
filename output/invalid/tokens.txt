@@ -1,0 +1,89 @@
+Line 3: KEYWORD -> int
+Line 3: OPERATOR -> :=
+Line 3: INTEGER -> 5   [Value=5]
+Line 3: PUNCTUATION -> ;
+Line 4: KEYWORD -> int
+Line 4: OPERATOR -> :=
+Line 4: INTEGER -> 3   [Value=3]
+Line 4: PUNCTUATION -> ;
+Line 5: KEYWORD -> int
+Line 5: OPERATOR -> :=
+Line 5: INTEGER -> 7   [Value=7]
+Line 5: PUNCTUATION -> ;
+Line 6: KEYWORD -> int
+Line 6: OPERATOR -> :=
+Line 6: INTEGER -> 1   [Value=1]
+Line 6: PUNCTUATION -> ;
+Line 8: KEYWORD -> int
+Line 8: IDENTIFIER -> _sa   [Length=3]
+Line 8: OPERATOR -> :=
+Line 8: PUNCTUATION -> ;
+Line 9: KEYWORD -> int
+Line 9: IDENTIFIER -> _sb   [Length=3]
+Line 9: OPERATOR -> :=
+Line 9: PUNCTUATION -> ;
+Line 10: KEYWORD -> int
+Line 10: IDENTIFIER -> _sc   [Length=3]
+Line 10: OPERATOR -> :=
+Line 10: PUNCTUATION -> ;
+Line 11: KEYWORD -> int
+Line 11: IDENTIFIER -> _sd   [Length=3]
+Line 11: OPERATOR -> :=
+Line 11: PUNCTUATION -> ;
+Line 12: KEYWORD -> int
+Line 12: IDENTIFIER -> _se   [Length=3]
+Line 12: OPERATOR -> :=
+Line 12: PUNCTUATION -> ;
+Line 14: KEYWORD -> string
+Line 14: IDENTIFIER -> _sf   [Length=3]
+Line 14: OPERATOR -> :=
+Line 14: PUNCTUATION -> ;
+Line 15: KEYWORD -> string
+Line 15: IDENTIFIER -> _sg   [Length=3]
+Line 15: OPERATOR -> :=
+Line 15: PUNCTUATION -> ;
+Line 17: KEYWORD -> string
+Line 17: IDENTIFIER -> _sh   [Length=3]
+Line 17: OPERATOR -> :=
+Line 19: KEYWORD -> char
+Line 19: IDENTIFIER -> _si   [Length=3]
+Line 19: OPERATOR -> :=
+Line 19: PUNCTUATION -> ;
+Line 20: KEYWORD -> char
+Line 20: IDENTIFIER -> _sj   [Length=3]
+Line 20: OPERATOR -> :=
+Line 20: PUNCTUATION -> ;
+Line 22: KEYWORD -> char
+Line 22: IDENTIFIER -> _sk   [Length=3]
+Line 22: OPERATOR -> :=
+Line 24: IDENTIFIER -> _sl   [Length=3]
+Line 24: OPERATOR -> :=
+Line 24: IDENTIFIER -> _sl   [Length=3]
+Line 24: INTEGER -> 5   [Value=5]
+Line 24: PUNCTUATION -> ;
+Line 25: IDENTIFIER -> _sm   [Length=3]
+Line 25: OPERATOR -> :=
+Line 25: IDENTIFIER -> _sm   [Length=3]
+Line 25: INTEGER -> 2   [Value=2]
+Line 25: PUNCTUATION -> ;
+Line 27: IDENTIFIER -> _sa   [Length=3]
+Line 27: IDENTIFIER -> _sb   [Length=3]
+Line 27: PUNCTUATION -> ;
+Line 28: KEYWORD -> mogambo
+Line 28: IDENTIFIER -> _sa   [Length=3]
+Line 28: PUNCTUATION -> ;
+Line 29: KEYWORD -> if
+Line 29: PUNCTUATION -> (
+Line 29: IDENTIFIER -> _sa   [Length=3]
+Line 29: IDENTIFIER -> _sb   [Length=3]
+Line 29: PUNCTUATION -> )
+Line 29: PUNCTUATION -> {
+Line 29: PUNCTUATION -> }
+Line 30: IDENTIFIER -> _sa   [Length=3]
+Line 30: IDENTIFIER -> _sb   [Length=3]
+Line 30: PUNCTUATION -> ;
+Line 31: IDENTIFIER -> _sa   [Length=3]
+Line 31: OPERATOR -> :=
+Line 31: IDENTIFIER -> _sa   [Length=3]
+Line 31: INTEGER -> 1   [Value=1]
+Line 31: PUNCTUATION -> ;

@@ -1,0 +1,58 @@
+// Phase 1 mini program - Shammas Munir (L1F23BSCS0640)
+## Bollywood language: A = 10, N = 7, V = 2
+
+munirCommit@ int _slimit := GABBAR50@;
+munirCommit@ int _sstep := 0b101;
+int _stotal := 0;
+int _scount := 0;
+bool _sdone := namumkin$;
+string _smsg := "Mogambo khush hua\n";
+char _sgrade := 'A';
+char _stab := '\t';
+
+baap int _sadd(int _sa, int _sb) {
+    return _sa + _sb;
+}
+
+baap bool _sisSmall(int _sx) {
+    if (_sx <= DOAADMI2#) {
+        return allIsWell$;
+    } else {
+        return namumkin$;
+    }
+}
+
+shammasBhai$ () {
+    mogambo ->> "Kitne aadmi the?\t";
+    bolo640 (_scount);
+
+    while (_stotal <= _slimit) {
+        _stotal := _sadd(_stotal, _sstep);
+        if (_stotal <= 0b11110) {
+            mogambo ->> "abhi chhota hai";
+        } else {
+            palat;
+        }
+    }
+
+    kitneAadmiThe (_scount) {
+        if (_sisSmall(_scount)) {
+            mogambo ->> "Sardar, do aadmi the";
+        }
+        _scount := _scount + 1;
+    }
+
+    int _sfirst := 10;
+    int _ssecond := 20;
+    _sfirst <$> _ssecond;   ## swap the two values
+    _sdone := allIsWell$;
+    mogambo ->> "Path: C:\\films \"Sholay\"";
+    mogambo ->> _smsg;
+    mogambo ->> _sgrade;
+
+    // two intentional lexical errors below
+    int _sbad := 0b102;
+    int total := 5;
+
+    khatam23#;
+}

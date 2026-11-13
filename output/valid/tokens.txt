@@ -1,0 +1,198 @@
+Line 4: KEYWORD -> munirCommit@
+Line 4: KEYWORD -> int
+Line 4: IDENTIFIER -> _slimit   [Length=7]
+Line 4: OPERATOR -> :=
+Line 4: CONSTANT -> GABBAR50@   [Value=50]
+Line 4: PUNCTUATION -> ;
+Line 5: KEYWORD -> munirCommit@
+Line 5: KEYWORD -> int
+Line 5: IDENTIFIER -> _sstep   [Length=6]
+Line 5: OPERATOR -> :=
+Line 5: BINARY -> 0b101   [Value=5]
+Line 5: PUNCTUATION -> ;
+Line 6: KEYWORD -> int
+Line 6: IDENTIFIER -> _stotal   [Length=7]
+Line 6: OPERATOR -> :=
+Line 6: INTEGER -> 0   [Value=0]
+Line 6: PUNCTUATION -> ;
+Line 7: KEYWORD -> int
+Line 7: IDENTIFIER -> _scount   [Length=7]
+Line 7: OPERATOR -> :=
+Line 7: INTEGER -> 0   [Value=0]
+Line 7: PUNCTUATION -> ;
+Line 8: KEYWORD -> bool
+Line 8: IDENTIFIER -> _sdone   [Length=6]
+Line 8: OPERATOR -> :=
+Line 8: BOOLEAN -> namumkin$   [Value=false]
+Line 8: PUNCTUATION -> ;
+Line 9: KEYWORD -> string
+Line 9: IDENTIFIER -> _smsg   [Length=5]
+Line 9: OPERATOR -> :=
+Line 9: STRING -> "Mogambo khush hua\n"   [Length=18]
+Line 9: PUNCTUATION -> ;
+Line 10: KEYWORD -> char
+Line 10: IDENTIFIER -> _sgrade   [Length=7]
+Line 10: OPERATOR -> :=
+Line 10: CHAR -> 'A'   [ASCII=65]
+Line 10: PUNCTUATION -> ;
+Line 11: KEYWORD -> char
+Line 11: IDENTIFIER -> _stab   [Length=5]
+Line 11: OPERATOR -> :=
+Line 11: CHAR -> '\t'   [ASCII=9]
+Line 11: PUNCTUATION -> ;
+Line 13: KEYWORD -> baap
+Line 13: KEYWORD -> int
+Line 13: IDENTIFIER -> _sadd   [Length=5]
+Line 13: PUNCTUATION -> (
+Line 13: KEYWORD -> int
+Line 13: IDENTIFIER -> _sa   [Length=3]
+Line 13: PUNCTUATION -> ,
+Line 13: KEYWORD -> int
+Line 13: IDENTIFIER -> _sb   [Length=3]
+Line 13: PUNCTUATION -> )
+Line 13: PUNCTUATION -> {
+Line 14: KEYWORD -> return
+Line 14: IDENTIFIER -> _sa   [Length=3]
+Line 14: OPERATOR -> +
+Line 14: IDENTIFIER -> _sb   [Length=3]
+Line 14: PUNCTUATION -> ;
+Line 15: PUNCTUATION -> }
+Line 17: KEYWORD -> baap
+Line 17: KEYWORD -> bool
+Line 17: IDENTIFIER -> _sisSmall   [Length=9]
+Line 17: PUNCTUATION -> (
+Line 17: KEYWORD -> int
+Line 17: IDENTIFIER -> _sx   [Length=3]
+Line 17: PUNCTUATION -> )
+Line 17: PUNCTUATION -> {
+Line 18: KEYWORD -> if
+Line 18: PUNCTUATION -> (
+Line 18: IDENTIFIER -> _sx   [Length=3]
+Line 18: OPERATOR -> <=
+Line 18: CONSTANT -> DOAADMI2#   [Value=2]
+Line 18: PUNCTUATION -> )
+Line 18: PUNCTUATION -> {
+Line 19: KEYWORD -> return
+Line 19: BOOLEAN -> allIsWell$   [Value=true]
+Line 19: PUNCTUATION -> ;
+Line 20: PUNCTUATION -> }
+Line 20: KEYWORD -> else
+Line 20: PUNCTUATION -> {
+Line 21: KEYWORD -> return
+Line 21: BOOLEAN -> namumkin$   [Value=false]
+Line 21: PUNCTUATION -> ;
+Line 22: PUNCTUATION -> }
+Line 23: PUNCTUATION -> }
+Line 25: KEYWORD -> shammasBhai$
+Line 25: PUNCTUATION -> (
+Line 25: PUNCTUATION -> )
+Line 25: PUNCTUATION -> {
+Line 26: KEYWORD -> mogambo
+Line 26: OPERATOR -> ->>
+Line 26: STRING -> "Kitne aadmi the?\t"   [Length=17]
+Line 26: PUNCTUATION -> ;
+Line 27: KEYWORD -> bolo640
+Line 27: PUNCTUATION -> (
+Line 27: IDENTIFIER -> _scount   [Length=7]
+Line 27: PUNCTUATION -> )
+Line 27: PUNCTUATION -> ;
+Line 29: KEYWORD -> while
+Line 29: PUNCTUATION -> (
+Line 29: IDENTIFIER -> _stotal   [Length=7]
+Line 29: OPERATOR -> <=
+Line 29: IDENTIFIER -> _slimit   [Length=7]
+Line 29: PUNCTUATION -> )
+Line 29: PUNCTUATION -> {
+Line 30: IDENTIFIER -> _stotal   [Length=7]
+Line 30: OPERATOR -> :=
+Line 30: IDENTIFIER -> _sadd   [Length=5]
+Line 30: PUNCTUATION -> (
+Line 30: IDENTIFIER -> _stotal   [Length=7]
+Line 30: PUNCTUATION -> ,
+Line 30: IDENTIFIER -> _sstep   [Length=6]
+Line 30: PUNCTUATION -> )
+Line 30: PUNCTUATION -> ;
+Line 31: KEYWORD -> if
+Line 31: PUNCTUATION -> (
+Line 31: IDENTIFIER -> _stotal   [Length=7]
+Line 31: OPERATOR -> <=
+Line 31: BINARY -> 0b11110   [Value=30]
+Line 31: PUNCTUATION -> )
+Line 31: PUNCTUATION -> {
+Line 32: KEYWORD -> mogambo
+Line 32: OPERATOR -> ->>
+Line 32: STRING -> "abhi chhota hai"   [Length=15]
+Line 32: PUNCTUATION -> ;
+Line 33: PUNCTUATION -> }
+Line 33: KEYWORD -> else
+Line 33: PUNCTUATION -> {
+Line 34: KEYWORD -> palat
+Line 34: PUNCTUATION -> ;
+Line 35: PUNCTUATION -> }
+Line 36: PUNCTUATION -> }
+Line 38: KEYWORD -> kitneAadmiThe
+Line 38: PUNCTUATION -> (
+Line 38: IDENTIFIER -> _scount   [Length=7]
+Line 38: PUNCTUATION -> )
+Line 38: PUNCTUATION -> {
+Line 39: KEYWORD -> if
+Line 39: PUNCTUATION -> (
+Line 39: IDENTIFIER -> _sisSmall   [Length=9]
+Line 39: PUNCTUATION -> (
+Line 39: IDENTIFIER -> _scount   [Length=7]
+Line 39: PUNCTUATION -> )
+Line 39: PUNCTUATION -> )
+Line 39: PUNCTUATION -> {
+Line 40: KEYWORD -> mogambo
+Line 40: OPERATOR -> ->>
+Line 40: STRING -> "Sardar, do aadmi the"   [Length=20]
+Line 40: PUNCTUATION -> ;
+Line 41: PUNCTUATION -> }
+Line 42: IDENTIFIER -> _scount   [Length=7]
+Line 42: OPERATOR -> :=
+Line 42: IDENTIFIER -> _scount   [Length=7]
+Line 42: OPERATOR -> +
+Line 42: INTEGER -> 1   [Value=1]
+Line 42: PUNCTUATION -> ;
+Line 43: PUNCTUATION -> }
+Line 45: KEYWORD -> int
+Line 45: IDENTIFIER -> _sfirst   [Length=7]
+Line 45: OPERATOR -> :=
+Line 45: INTEGER -> 10   [Value=10]
+Line 45: PUNCTUATION -> ;
+Line 46: KEYWORD -> int
+Line 46: IDENTIFIER -> _ssecond   [Length=8]
+Line 46: OPERATOR -> :=
+Line 46: INTEGER -> 20   [Value=20]
+Line 46: PUNCTUATION -> ;
+Line 47: IDENTIFIER -> _sfirst   [Length=7]
+Line 47: OPERATOR -> <$>
+Line 47: IDENTIFIER -> _ssecond   [Length=8]
+Line 47: PUNCTUATION -> ;
+Line 48: IDENTIFIER -> _sdone   [Length=6]
+Line 48: OPERATOR -> :=
+Line 48: BOOLEAN -> allIsWell$   [Value=true]
+Line 48: PUNCTUATION -> ;
+Line 49: KEYWORD -> mogambo
+Line 49: OPERATOR -> ->>
+Line 49: STRING -> "Path: C:\\films \"Sholay\""   [Length=23]
+Line 49: PUNCTUATION -> ;
+Line 50: KEYWORD -> mogambo
+Line 50: OPERATOR -> ->>
+Line 50: IDENTIFIER -> _smsg   [Length=5]
+Line 50: PUNCTUATION -> ;
+Line 51: KEYWORD -> mogambo
+Line 51: OPERATOR -> ->>
+Line 51: IDENTIFIER -> _sgrade   [Length=7]
+Line 51: PUNCTUATION -> ;
+Line 54: KEYWORD -> int
+Line 54: IDENTIFIER -> _sbad   [Length=5]
+Line 54: OPERATOR -> :=
+Line 54: PUNCTUATION -> ;
+Line 55: KEYWORD -> int
+Line 55: OPERATOR -> :=
+Line 55: INTEGER -> 5   [Value=5]
+Line 55: PUNCTUATION -> ;
+Line 57: KEYWORD -> khatam23#
+Line 57: PUNCTUATION -> ;
+Line 58: PUNCTUATION -> }

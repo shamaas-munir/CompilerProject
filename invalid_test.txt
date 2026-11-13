@@ -1,0 +1,31 @@
+## invalid_test.txt - lexical error cases for the Phase 1 scanner
+
+int total := 5;               // 1. Invalid identifier: missing _s prefix
+int _xcount := 3;             // 2. Invalid identifier: wrong letter after underscore
+int _s_value := 7;            // 3. Invalid identifier: underscore not allowed after _s
+int _stotal$ := 1;            // 4. Invalid identifier: symbol attached to identifier
+
+int _sa := 0b1021;            // 5. Malformed number: 2 is not a binary digit
+int _sb := 0b;                // 6. Malformed number: binary with no digits
+int _sc := 45..7;             // 7. Malformed number: double dot
+int _sd := 12abc;             // 8. Malformed number: letters after digits
+int _se := 3.14;              // 9. Malformed number: floating point not in this language
+
+string _sf := "bad \q escape";  // 10. Invalid escape sequence \q
+string _sg := "hi";             // 11. String too short: needs at least 3 characters
+// 12. Unterminated string on the next line
+string _sh := "Mogambo khush
+
+char _si := 'ab';             // 13. Invalid character literal: two characters
+char _sj := '';               // 14. Invalid character literal: empty
+// 15. Invalid character literal: missing closing quote on the next line
+char _sk := 'x
+
+_sl := _sl @ 5;               // 16. Unknown symbol @
+_sm := _sm [ 2;               // 17. Unknown symbol [
+
+_sa <$ _sb;                   // 18. Incomplete custom operator: <$ instead of <$>
+mogambo -> _sa;               // 19. Incomplete operator: -> instead of ->>
+if (_sa == _sb) { }           // 20. Invalid operator ==
+_sa <$$> _sb;                 // 21. Invalid custom operator <$$>
+_sa := _sa ++ 1;              // 22. Invalid operator ++

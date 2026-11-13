@@ -1,0 +1,22 @@
+Line 3: ERROR -> Invalid Identifier "total"
+Line 4: ERROR -> Invalid Identifier "_xcount"
+Line 5: ERROR -> Invalid Identifier "_s_value"
+Line 6: ERROR -> Invalid Identifier "_stotal$"
+Line 8: ERROR -> Malformed Number "0b1021"
+Line 9: ERROR -> Malformed Number "0b"
+Line 10: ERROR -> Malformed Number "45..7"
+Line 11: ERROR -> Malformed Number "12abc"
+Line 12: ERROR -> Malformed Number "3.14"
+Line 14: ERROR -> Invalid Escape Sequence "bad \q escape"
+Line 15: ERROR -> String Too Short "hi"
+Line 17: ERROR -> Unterminated String "Mogambo khush
+Line 19: ERROR -> Invalid Character Literal 'ab'
+Line 20: ERROR -> Invalid Character Literal ''
+Line 22: ERROR -> Invalid Character Literal 'x
+Line 24: ERROR -> Unknown Symbol "@"
+Line 25: ERROR -> Unknown Symbol "["
+Line 27: ERROR -> Incomplete Operator "<$"
+Line 28: ERROR -> Incomplete Operator "->"
+Line 29: ERROR -> Invalid Operator "=="
+Line 30: ERROR -> Invalid Operator "<$$>"
+Line 31: ERROR -> Invalid Operator "++"
