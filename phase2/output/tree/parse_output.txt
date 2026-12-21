@@ -1,0 +1,8 @@
+Parsing tree_test.txt
+
+Line 1: Program start (shammasBhai$)
+Line 2: Declaration statement -> _sa
+Line 3: Output statement (mogambo)
+Line 4: Program end (khatam23#)
+
+Syntax analysis successful

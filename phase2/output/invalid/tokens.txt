@@ -1,0 +1,76 @@
+Line 4: KEYWORD -> munirCommit@
+Line 4: KEYWORD -> int
+Line 4: IDENTIFIER -> _slimit   [Length=7]
+Line 4: OPERATOR -> :=
+Line 4: CONSTANT -> GABBAR50@   [Value=50]
+Line 4: PUNCTUATION -> ;
+Line 6: KEYWORD -> baap
+Line 6: KEYWORD -> int
+Line 6: IDENTIFIER -> _sadd   [Length=5]
+Line 6: PUNCTUATION -> (
+Line 6: KEYWORD -> int
+Line 6: IDENTIFIER -> _sa   [Length=3]
+Line 6: PUNCTUATION -> ,
+Line 6: KEYWORD -> int
+Line 6: IDENTIFIER -> _sb   [Length=3]
+Line 6: PUNCTUATION -> )
+Line 6: PUNCTUATION -> {
+Line 7: KEYWORD -> return
+Line 7: IDENTIFIER -> _sa   [Length=3]
+Line 7: OPERATOR -> +
+Line 7: IDENTIFIER -> _sb   [Length=3]
+Line 7: PUNCTUATION -> ;
+Line 8: PUNCTUATION -> }
+Line 10: KEYWORD -> shammasBhai$
+Line 10: PUNCTUATION -> (
+Line 10: PUNCTUATION -> )
+Line 10: PUNCTUATION -> {
+Line 11: KEYWORD -> int
+Line 11: IDENTIFIER -> _stotal   [Length=7]
+Line 11: OPERATOR -> :=
+Line 11: INTEGER -> 0   [Value=0]
+Line 12: KEYWORD -> mogambo
+Line 12: OPERATOR -> ->>
+Line 12: STRING -> "shuru ho gaya"   [Length=13]
+Line 12: PUNCTUATION -> ;
+Line 14: KEYWORD -> bolo640
+Line 14: PUNCTUATION -> (
+Line 14: IDENTIFIER -> _stotal   [Length=7]
+Line 14: PUNCTUATION -> ;
+Line 15: KEYWORD -> mogambo
+Line 15: IDENTIFIER -> _stotal   [Length=7]
+Line 15: PUNCTUATION -> ;
+Line 16: KEYWORD -> int
+Line 16: OPERATOR -> :=
+Line 16: INTEGER -> 10   [Value=10]
+Line 16: PUNCTUATION -> ;
+Line 17: IDENTIFIER -> _stotal   [Length=7]
+Line 17: IDENTIFIER -> _slimit   [Length=7]
+Line 17: OPERATOR -> :=
+Line 17: INTEGER -> 5   [Value=5]
+Line 17: PUNCTUATION -> ;
+Line 18: IDENTIFIER -> _stotal   [Length=7]
+Line 18: OPERATOR -> :=
+Line 18: IDENTIFIER -> _stotal   [Length=7]
+Line 18: OPERATOR -> +
+Line 18: PUNCTUATION -> ;
+Line 20: KEYWORD -> while
+Line 20: PUNCTUATION -> (
+Line 20: IDENTIFIER -> _stotal   [Length=7]
+Line 20: OPERATOR -> <=
+Line 20: IDENTIFIER -> _slimit   [Length=7]
+Line 20: PUNCTUATION -> )
+Line 20: PUNCTUATION -> {
+Line 21: IDENTIFIER -> _stotal   [Length=7]
+Line 21: OPERATOR -> :=
+Line 21: IDENTIFIER -> _sadd   [Length=5]
+Line 21: PUNCTUATION -> (
+Line 21: IDENTIFIER -> _stotal   [Length=7]
+Line 21: PUNCTUATION -> ,
+Line 21: INTEGER -> 1   [Value=1]
+Line 21: PUNCTUATION -> )
+Line 21: PUNCTUATION -> ;
+Line 22: PUNCTUATION -> }
+Line 24: KEYWORD -> khatam23#
+Line 24: PUNCTUATION -> ;
+Line 25: PUNCTUATION -> }

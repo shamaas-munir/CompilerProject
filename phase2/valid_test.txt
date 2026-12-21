@@ -1,0 +1,57 @@
+// Phase 2 valid program - Shammas Munir (L1F23BSCS0640)
+## Phase 1 mini program extended: same tokens, no lexical errors
+
+munirCommit@ int _slimit := GABBAR50@;
+munirCommit@ int _sstep := 0b101;
+int _stotal := 0;
+int _scount := 0;
+bool _sdone := namumkin$;
+string _smsg := "Mogambo khush hua\n";
+char _sgrade := 'A';
+char _stab := '\t';
+int _sresult;
+
+baap int _sadd(int _sa, int _sb) {
+    return _sa + _sb;
+}
+
+baap bool _sisSmall(int _sx) {
+    if (_sx <= DOAADMI2#) {
+        return allIsWell$;
+    } else {
+        return namumkin$;
+    }
+}
+
+shammasBhai$ () {
+    mogambo ->> "Kitne aadmi the?\t";
+    bolo640 (_scount);
+
+    while (_stotal <= _slimit) {
+        _stotal := _sadd(_stotal, _sstep);
+        if (_stotal <= 0b11110) {
+            mogambo ->> "abhi chhota hai";
+        } else {
+            palat;
+        }
+    }
+
+    kitneAadmiThe (_scount) {
+        if (_sisSmall(_scount)) {
+            mogambo ->> "Sardar, do aadmi the";
+        }
+        _scount := _scount + 1;
+    }
+
+    int _sfirst := 10;
+    int _ssecond := 20;
+    _sfirst <$> _ssecond;   ## swap the two values
+    _sdone := allIsWell$;
+    _sresult := (_sfirst + _ssecond) + _sadd(_sfirst, 5);
+    mogambo ->> "Path: C:\\films \"Sholay\"";
+    mogambo ->> _smsg;
+    mogambo ->> _sgrade;
+    mogambo ->> _sresult;
+
+    khatam23#;
+}

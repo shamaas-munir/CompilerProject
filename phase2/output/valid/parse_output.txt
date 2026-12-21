@@ -1,0 +1,41 @@
+Parsing valid_test.txt
+
+Line 4: Constant declaration (munirCommit@) -> _slimit
+Line 5: Constant declaration (munirCommit@) -> _sstep
+Line 6: Declaration statement -> _stotal
+Line 7: Declaration statement -> _scount
+Line 8: Declaration statement -> _sdone
+Line 9: Declaration statement -> _smsg
+Line 10: Declaration statement -> _sgrade
+Line 11: Declaration statement -> _stab
+Line 12: Declaration statement -> _sresult
+Line 15: Return statement
+Line 14: Function definition (baap) -> _sadd
+Line 20: Return statement
+Line 22: Return statement
+Line 19: Conditional statement (if-else)
+Line 18: Function definition (baap) -> _sisSmall
+Line 26: Program start (shammasBhai$)
+Line 27: Output statement (mogambo)
+Line 28: Input statement (bolo640) -> _scount
+Line 31: Assignment statement -> _stotal
+Line 33: Output statement (mogambo)
+Line 35: Break statement (palat)
+Line 32: Conditional statement (if-else)
+Line 30: Loop statement (while)
+Line 41: Output statement (mogambo)
+Line 40: Conditional statement (if)
+Line 43: Assignment statement -> _scount
+Line 39: Loop statement (kitneAadmiThe)
+Line 46: Declaration statement -> _sfirst
+Line 47: Declaration statement -> _ssecond
+Line 48: Swap statement -> _sfirst <$> _ssecond
+Line 49: Assignment statement -> _sdone
+Line 50: Assignment statement -> _sresult
+Line 51: Output statement (mogambo)
+Line 52: Output statement (mogambo)
+Line 53: Output statement (mogambo)
+Line 54: Output statement (mogambo)
+Line 56: Program end (khatam23#)
+
+Syntax analysis successful

@@ -1,0 +1,14 @@
+
+========== TOKEN SUMMARY ==========
+Keywords                 : 4
+Identifiers              : 2
+Numeric literals         : 1
+String/character literals: 0
+Boolean literals/constants: 0
+Operators                : 2
+Punctuations             : 7
+Comments ignored         : 0
+Lexical errors           : 0
+===================================
+Syntax errors            : 0
+Result                   : Syntax analysis successful

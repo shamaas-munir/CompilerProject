@@ -1,0 +1,16 @@
+Line 1: KEYWORD -> shammasBhai$
+Line 1: PUNCTUATION -> (
+Line 1: PUNCTUATION -> )
+Line 1: PUNCTUATION -> {
+Line 2: KEYWORD -> int
+Line 2: IDENTIFIER -> _sa   [Length=3]
+Line 2: OPERATOR -> :=
+Line 2: INTEGER -> 5   [Value=5]
+Line 2: PUNCTUATION -> ;
+Line 3: KEYWORD -> mogambo
+Line 3: OPERATOR -> ->>
+Line 3: IDENTIFIER -> _sa   [Length=3]
+Line 3: PUNCTUATION -> ;
+Line 4: KEYWORD -> khatam23#
+Line 4: PUNCTUATION -> ;
+Line 5: PUNCTUATION -> }

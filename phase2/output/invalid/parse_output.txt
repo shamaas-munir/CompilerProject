@@ -1,0 +1,17 @@
+Parsing invalid_test.txt
+
+Line 4: Constant declaration (munirCommit@) -> _slimit
+Line 7: Return statement
+Line 6: Function definition (baap) -> _sadd
+Line 10: Program start (shammasBhai$)
+Line 11: SYNTAX ERROR (Missing token) -> expected ';' but found 'mogambo' on line 12
+Line 14: SYNTAX ERROR (Missing token) -> expected ')' but found ';'
+Line 15: SYNTAX ERROR (Missing token) -> expected '->>' but found IDENTIFIER "_stotal"
+Line 16: SYNTAX ERROR (Missing token) -> expected IDENTIFIER but found ':='
+Line 17: SYNTAX ERROR (Invalid statement structure) -> expected ':=' or '<$>' but found IDENTIFIER "_slimit"
+Line 18: SYNTAX ERROR (Invalid statement structure) -> expected IDENTIFIER or STRING or CHAR or INTEGER or BINARY or BOOLEAN or ... but found ';'
+Line 21: Assignment statement -> _stotal
+Line 20: Loop statement (while)
+Line 24: Program end (khatam23#)
+
+Syntax analysis failed: 6 syntax error(s), 0 lexical error(s)

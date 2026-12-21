@@ -1,0 +1,25 @@
+// Phase 2 invalid program - Shammas Munir (L1F23BSCS0640)
+## all tokens are valid Phase 1 tokens, only the structure is wrong
+
+munirCommit@ int _slimit := GABBAR50@;
+
+baap int _sadd(int _sa, int _sb) {
+    return _sa + _sb;
+}
+
+shammasBhai$ () {
+    int _stotal := 0
+    mogambo ->> "shuru ho gaya";      // 1. missing ';' at the end of line 11
+
+    bolo640 (_stotal;                 // 2. missing ')'
+    mogambo _stotal;                  // 3. missing '->>'
+    int := 10;                        // 4. missing identifier after type
+    _stotal _slimit := 5;             // 5. invalid structure: two identifiers
+    _stotal := _stotal + ;            // 6. invalid structure: incomplete expression
+
+    while (_stotal <= _slimit) {
+        _stotal := _sadd(_stotal, 1);
+    }
+
+    khatam23#;
+}
